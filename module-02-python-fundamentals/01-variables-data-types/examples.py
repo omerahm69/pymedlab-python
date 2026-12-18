@@ -1,28 +1,19 @@
 
-glucose=95;
-hemoglobin=13.8;
-patient_name="John";
-age=5.6;
-test_name="Glucose";
-result=5.6;
-unit="mmol/L";
+""" Imagine you are analyzing a CT examination. Instead of repeatedly typing the slice thickness throughout your program, you can store it in a variable. and then use that variable whenever you need to reference the slice thickness.  Python creates variables automatically when you assign a value. We display the value of a variable by using the print() function. """
 
-print(test_name)
-print(result)
-print(unit)
-
-print(glucose)
-print(hemoglobin)
-print(patient_name)
-print(age)
-
+slice_thickness = 1.25
 patient_name = "Sarah Johnson"
-age = 57
+
+patient = "John Smith" 
+age = 57 
 slice_thickness = 1.0
 
-print(patient_name)
+print (patient_name)
+print(slice_thickness)
+print(patient)
 print(age)
 print(slice_thickness)
+
 
 patient_age = 45
 patient_height = 1.72
@@ -47,3 +38,14 @@ number_of_fractions = 20
 total_dose = dose * number_of_fractions
 
 print("Total dose:", total_dose, "Gy")
+=======
+""" Python supports several built-in data types. You can also use the type() 
+function to determine the data type of a variable. """
+
+slice_thickness = 0.62
+contrast_used = True 
+print(type(contrast_used))
+
+print(type(patient_name))
+print(type(age))
+print(type(slice_thickness))
